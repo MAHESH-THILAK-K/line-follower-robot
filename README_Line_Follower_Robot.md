@@ -32,7 +32,12 @@ This project demonstrates how sensing, signal conditioning, switching and feedba
 
 <!-- Add your single project photograph at assets/line-follower-robot.jpg and keep this as the only project image in the README. -->
 <p align="center">
-  <img src="assets/line-follower-robot.jpg" alt="Completed analog line follower robot prototype" width="720" />
+
+| Front View | Top / Side View |
+| :---: | :---: |
+| <img src="https://github.com/user-attachments/assets/6904483b-98b7-4cdd-81de-f1009163eed3" alt="PIC" width="400"/> | <img src="https://github.com/user-attachments/assets/3a5ae84e-6038-475f-a3fc-bd8128223519" alt="PIC 2" width="400"/> |
+
+
 </p>
 
 ## Hardware Used
